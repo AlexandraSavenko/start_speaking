@@ -16,7 +16,7 @@ export const lesson14 = {
         { url: "house", label: "house" },
         { url: "plane", label: "plane" },
         { url: "car", label: "car" },
-        { url: "game", label: "game" },
+        { url: "game", label: "game console" },
       ],
     },
     {
@@ -28,6 +28,7 @@ export const lesson14 = {
          { url: "Chtree", label: "Christmas tree" },
         { url: "santa", label: "Santa" },
          { url: "milk", label: "milk" },
+         { url: "present", label: "present" },
       ],
     },
     {
