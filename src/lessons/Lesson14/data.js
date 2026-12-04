@@ -21,7 +21,7 @@ export const lesson14 = {
     },
     {
       id: "task2",
-      title: "Actions",
+      title: "Christmas",
       type: "Look and say",
       images: [
         { url: "reindeer", label: "reindeer" },
