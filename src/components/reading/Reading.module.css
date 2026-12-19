@@ -16,6 +16,9 @@
   gap: 1.5rem;
 }
 
+.imageWrap{
+  position: relative;
+}
 
 .readingContent img {
   width: 100%;
@@ -24,6 +27,17 @@
   aspect-ratio: 1/1;
   display: block;
   margin: 0 auto;
+}
+.result{
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translateY(-50%, -50%);
+  background-color: white;
+  aspect-ratio: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
 }
 
 .readingContent p {
@@ -46,3 +60,4 @@
 /* .textBlock:nth-child(1){
     flex-shrink: 0;
 } */
+

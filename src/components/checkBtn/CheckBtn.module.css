@@ -1,0 +1,34 @@
+.checkBtn {
+  font-family: var(--second-font);
+  font-size: 1rem;
+  font-weight: 700;
+  color: var(--text-on-dark);
+
+  background: var(--accent);
+  border: none;
+  border-radius: 12px;
+
+  padding: 12px 28px;
+  min-width: 120px;
+
+  cursor: pointer;
+  box-shadow: 0 4px 0 #1946a3;
+
+  transition: all 0.2s ease;
+}
+
+.checkBtn:hover {
+  background: var(--accent-hover);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 0 #1946a3;
+}
+
+.checkBtn:active {
+  transform: translateY(2px);
+  box-shadow: 0 2px 0 #1946a3;
+}
+
+.checkBtn:focus-visible {
+  outline: 3px solid #93c5fd;
+  outline-offset: 4px;
+}

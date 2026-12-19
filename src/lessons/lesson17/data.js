@@ -34,13 +34,15 @@ export const lesson17 = {
     {
       id: 1,
       altText: "picture.",
+      type: "toggle",
+      result: [0, 1, 2, 4, 5],
       text: [
         "It is rainy outside.",
         "In the house, the walls are green.",
-        "There are three children in the house. They are on the rug.",
-        "The children have red mugs. They are drinking.",
+        "There are three children in the house.", "They are on the rug.",
+        "The children have red mugs.",
         "There is a basket of logs by the fireplace.",
-        "The dog is sleeping on the rug."
+        "The cat is sleeping in the basket."
       ],
     },
   ],
