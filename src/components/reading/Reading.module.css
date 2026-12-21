@@ -30,16 +30,21 @@
 }
 .result{
   position: absolute;
+  border-radius: 50%;
   top: 50%;
   left: 50%;
-  transform: translateY(-50%, -50%);
+  /* transform: translate(-50%, -50%); */
   background-color: white;
   aspect-ratio: 1;
   display: flex;
   align-items: center;
   justify-content: center;
 }
-
+.result svg {
+  width: 100%;
+  display: block;
+  aspect-ratio: 1;
+}
 .readingContent p {
   font-size: 1.1rem;
   line-height: 1.8;

@@ -75,7 +75,7 @@ export const lesson17 = {
       type: "Ask and look",
       dialogue: [
         { speaker: "A", line: "How many windows?" },
-        { speaker: "B", line: "There are five windows in the house." },
+        { speaker: "B", line: "This house has four windows." },
       ],
       table: [
         {
@@ -93,7 +93,8 @@ export const lesson17 = {
             "seven",
             "eight",
           ],
-          colomn6: ["doors", "windows", "chimneys", "stairs"],
+          colomn6: ["door", "window", "chimney", "stair"],
+          column7: "s"
         },
       ],
       images: [

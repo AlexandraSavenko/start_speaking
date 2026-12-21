@@ -5,6 +5,7 @@ import SpeakButton from "../speakButton/SpeakButton";
 import ToggleBtn from "../toggleBtn/ToggleBtn";
 import { useEffect, useState } from "react";
 import CheckBtn from "../checkBtn/CheckBtn";
+import { speakText } from "../../utils/voiceFunction";
 
 const Reading = () => {
   const { lessonId } = useParams();
@@ -19,8 +20,13 @@ const Reading = () => {
 const checkAnswers = (pageId) => { 
   const correctAnswers = lesson.pages.find(p=>p.id === pageId).result;
   const isCorrect = correctAnswers.length === falseAnswers.length && correctAnswers.every(id => falseAnswers.includes(id))
-setResult(isCorrect)
-console.log(isCorrect)
+  if(isCorrect){
+    setResult(isCorrect)
+    speakText("Yes, that is correct!")
+  }else{
+    speakText("Try again!")
+  }
+
   }
   useEffect(() => {console.log(falseAnswers)}, [falseAnswers])
   if (!lesson) return <p>Story not found.</p>;
